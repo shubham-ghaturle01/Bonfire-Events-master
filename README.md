@@ -231,6 +231,12 @@ npm run build
 # Set PORT environment variable
 # Deploy to hosting service with Node.js support
 ```
+<img width="552" height="735" alt="image" src="https://github.com/user-attachments/assets/658c36ad-4c9b-42bd-9e05-bb5e983d81a4" />
+<img width="552" height="735" alt="image" src="https://github.com/user-attachments/assets/61865adc-5304-42cb-9aa8-0772f3bc2942" />
+<img width="552" height="735" alt="image" src="https://github.com/user-attachments/assets/235071bb-f0fa-43a3-92b6-edf36bcd3228" />
+<img width="1224" height="797" alt="image" src="https://github.com/user-attachments/assets/e8539eec-9043-4667-92e2-275d52514600" />
+<img width="1224" height="797" alt="image" src="https://github.com/user-attachments/assets/d5734f65-b134-4335-adca-32eff0ffec49" />
+
 
 ## 🤝 Contributing
 
